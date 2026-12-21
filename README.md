@@ -4,16 +4,16 @@
 
 Summer 2027 civil engineering, architecture, construction and research internships in the US: environmental, lab and biotech.
 
-**975 open roles in the United States.** Last updated: 2026-12-20. Every Apply link goes to the employer's own posting.
+**967 open roles in the United States.** Last updated: 2026-12-21. Every Apply link goes to the employer's own posting.
 
-<!-- rows: 975 -->
-<!-- digest: f494ae1da2a5e7bd -->
+<!-- rows: 967 -->
+<!-- digest: 223962a57b50ed8a -->
 <!-- expires:  -->
 
-## Browse 975 roles by category
+## Browse 967 roles by category
 
-- [Civil Engineering, Architecture & Construction](#civil-engineering-architecture--construction) (744)
-- [Research & Lab](#research--lab) (231)
+- [Civil Engineering, Architecture & Construction](#civil-engineering-architecture--construction) (727)
+- [Research & Lab](#research--lab) (240)
 
 Newest roles first. Date Posted = when the employer posted the role.
 
@@ -21,6 +21,9 @@ Newest roles first. Date Posted = when the employer posted the role.
 
 | Company | Role | Location | Apply | Date Posted |
 |---|---|---|---|---|
+| **ABB** | Environment & sustainability - Summer | Mebane, NC | [Apply](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/Environment---sustainability---Summer_JR00056858) | Dec 21 |
+| **Consigli Construction** | VDC Intern (Summer 2027) | Milford, MA | [Apply](https://apply.workable.com/consigli-construction-1/j/95A05F04AD/) | Dec 21 |
+| **Goyette Mechanical Company Inc.** | Construction Management Internship (Ohio) - Summer 2027 | Hilliard, OH | [Apply](https://secure7.saashr.com/ta/6203918.careers?ShowJob=570933569) | Dec 21 |
 | **Apex Clean Energy** | Construction Summer Associate | Charlottesville, VA | [Apply](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167964959) | Dec 18 |
 | ↳ | Project Management Summer Associate | Charlottesville, VA | [Apply](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167965289) | Dec 18 |
 | ↳ | Civil Engineering Summer Associate | Charlottesville, VA | [Apply](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167965612) | Dec 18 |
@@ -37,7 +40,6 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Vistra** | Summer Intern - Sustainability & Strategy | Irving, TX | [Apply](https://vst.wd5.myworkdayjobs.com/vistra_careers/job/Irving-Texas/Intern---Sustainability---Strategy_40017205) | Dec 18 |
 | **WSP** | Civil Engineering Intern- Summer 2027 | <details><summary>17 locations</summary>Minneapolis, MN<br>Portland, OR<br>South Jordan, UT<br>Dallas, TX<br>St. Louis, MO<br>Cincinnati, OH<br>Onalaska, WI<br>New York, NY<br>Atlanta, GA<br>Tempe, AZ<br>Indianapolis, IN<br>Columbus, OH<br>Mooresville, NC<br>Raleigh, NC<br>Greensboro, NC<br>Glastonbury, CT<br>Boston, MA</details> | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101221) | Dec 18 |
 | **Applied Materials** | 2027 Environmental, Health and Safety / Product Safety Intern (Bachelors/Masters - Multiple Locations) | Santa Clara, CA | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2027-Environmental--Health-and-Safety---Product-Safety-Intern--Bachelors-Masters---Multiple-Locations-_R2635955-1) | Dec 17 |
-| **Consigli Construction** | Project Management Intern (Summer 2027) | <details><summary>4 locations</summary>Washington, DC<br>Waterville, ME<br>Williamstown, MA<br>City of Utica, NY</details> | [Apply](https://apply.workable.com/consigli-construction-1/j/7A2F2370AB/) | Dec 17 |
 | **HDR** | Civil/Highway Intern (Summer) | New York, NY | [Apply](https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=795280&lang=en) | Dec 17 |
 | **Legence** | Lighting Design Engineer Internship - Summer 2027 | Long Beach, CA | [Apply](https://jobs.dayforcehcm.com/en-us/legence/studentportal/jobs/36007) | Dec 17 |
 | **Perry Homes** | 2027 Summer Construction Management Internship - Jacksonville, Florida | Jacksonville, FL | [Apply](https://apply.workable.com/perryhomes/j/FDAB63789A/) | Dec 17 |
@@ -85,7 +87,6 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Barton & Loguidice, D.P.C.** | Intern (Multiple Locations - Summer 2027) | Town of Salina, NY | [Apply](https://secure7.saashr.com/ta/6206147.careers?ShowJob=621267214) | Dec 14 |
 | ↳ | Intern (Transportation Construction Inspection - Summer 2027) | Scarborough, ME | [Apply](https://secure7.saashr.com/ta/6206147.careers?ShowJob=621264101) | Dec 14 |
 | **CHA Consulting** | Health & Safety Internship - Summer 2027 | Norwell, MA · Boston, MA | [Apply](https://jobs-challp.icims.com/jobs/8626/job) | Dec 14 |
-| **City Of Starkville** | Copy Of Intern SOCSD - 21st Century CLC Grant - 2026/2027 School Year | Starkville, MS | [Apply](https://secure3.saashr.com/ta/6153952.careers?ShowJob=1074045444) | Dec 14 |
 | **Greenman-Pedersen Inc.** | Civil/Structural/Highway/Water Resources Engineering Internships (Summer 2027) | <details><summary>7 locations</summary>Buffalo, NY<br>Milford, DE<br>City of Rochester, NY<br>Columbia, MD<br>Bridgewater Township, NJ<br>New Castle, DE<br>City of Albany, NY</details> | [Apply](https://secure6.saashr.com/ta/6162827.careers?ShowJob=1074013664) | Dec 14 |
 | ↳ | Construction Inspection Internships (Summer 2027) | Shelton, CT | [Apply](https://secure6.saashr.com/ta/6162827.careers?ShowJob=1057250244) | Dec 14 |
 | ↳ | Land Surveying Internships (2027) | Buffalo, NY | [Apply](https://secure6.saashr.com/ta/6162827.careers?ShowJob=1074013665) | Dec 14 |
@@ -93,7 +94,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Knight Piesold and Co.** | Civil Engineer Internship - Summer 2027 | Denver, CO | [Apply](https://secure7.saashr.com/ta/6197874.careers?ShowJob=722078406) | Dec 14 |
 | ↳ | Geotechnical Engineer Internship - Summer 2027 | Denver, CO | [Apply](https://secure7.saashr.com/ta/6197874.careers?ShowJob=722078410) | Dec 14 |
 | ↳ | Water Resources Engineer Internship - Summer 2027 | Denver, CO | [Apply](https://secure7.saashr.com/ta/6197874.careers?ShowJob=722078407) | Dec 14 |
-| **Langan Engineering & Environmental Services** | Intern/Co-op – Landscape Architecture + Planning (Summer 2027) | <details><summary>7 locations</summary>Tampa, FL<br>Doylestown, PA<br>Arlington, VA<br>New Haven, CT<br>Parsippany-Troy Hills, NJ<br>Boston, MA<br>San Jose, CA</details> | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4544856009) | Dec 14 |
+| **Langan Engineering & Environmental Services** | Intern/Co-op – Landscape Architecture + Planning (Summer 2027) | <details><summary>6 locations</summary>Tampa, FL<br>Doylestown, PA<br>Arlington, VA<br>New Haven, CT<br>Parsippany-Troy Hills, NJ<br>Boston, MA</details> | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4544856009) | Dec 14 |
 | **LJB Inc.** | Construction Inspector Internship - Summer 2027 | South Portland, ME | [Apply](https://secure6.saashr.com/ta/6212228.careers?ShowJob=654809345) | Dec 14 |
 | ↳ | Tunnel Engineering Intern - Summer 2027 | Englewood, CO · Columbus, OH · Frederick, MD | [Apply](https://secure6.saashr.com/ta/6212228.careers?ShowJob=621259670) | Dec 14 |
 | **Mars** | Summer 2027 Mars Petcare Health, Safety, and Environment Internship | Fort Smith, AR · Lewisburg, OH | [Apply](https://mars.wd3.myworkdayjobs.com/External/job/USA-Ohio-Lewisburg/Summer-2027-Mars-Petcare-Health--Safety--and-Environment-Internship_R168200-1) | Dec 14 |
@@ -131,6 +132,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Bohler** | Civil Engineering Intern - Land Development, Summer 2027 | Washington, DC · City of Albany, NY · Tampa, FL | [Apply](https://jobs.gem.com/bohler-/am9icG9zdDrHCxQ3UHSrDINuNSBw-1Ui) | Dec 10 |
 | **Clean Harbors** | Receiving Chemist Intern - Summer 2027 | <details><summary>4 locations</summary>Dolton, IL<br>Phoenix, AZ<br>La Porte, TX<br>Cranston, RI</details> | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166664) | Dec 10 |
 | **Hyundai Motor America** | Vehicle Safety Strategy Engineering Intern (Internship - Summer 2027) | Michigan | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-Vehicle-Safety-Strategy-Engineering-Intern-%28Internship-Summer-2027%29-MI-48198/1457631600/) | Dec 10 |
+| **Johnson Controls** | HVAC Controls Systems Intern - Summer 2027 | Edison, NJ | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Edison-New-Jersey-United-States-of-America/HVAC-Controls-Systems-Intern---Summer-2027_WD30286676) | Dec 10 |
 | **Pape-Dawson, Florida** | Summer 2027 Internship - Land Development | Orlando, FL | [Apply](https://papedawson.wd12.myworkdayjobs.com/PDE/job/Orlando-FL/Summer-2027-Internship---Land-Development_JR101553) | Dec 10 |
 | **Port Authority of NY & NJ** | Summer Intern, EWR Structural Integrity | Newark, NJ | [Apply](https://jobs.jobvite.com/panynj/job/osbcBfwa?jv=6f73626342667761) | Dec 10 |
 | ↳ | Summer Intern, Landscape Architecture | New York, NY | [Apply](https://jobs.jobvite.com/panynj/job/oy3cBfw8?jv=6f79336342667738) | Dec 10 |
@@ -149,6 +151,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 | ↳ | PDS Summer 2027 Internship - New Jersey, NJ | Jersey City, NJ | [Apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/JERSEY-CITY-NJ/PDS-Summer-2027-Internship---New-Jersey--NJ_REQ549749) | Dec 9 |
 | ↳ | PDS Summer 2027 Internship - New York, NY | New York, NY | [Apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/PDS-Summer-2027-Internship---New-York--NY_REQ549768) | Dec 9 |
 | **Nestlé** | 2027 Nespresso Sustainability Internship | New York, NY | [Apply](https://jobdetails.nestle.com/job/New-York-2027-Nespresso-Sustainability-Internship-NY-10001/1464834833/) | Dec 9 |
+| **Northrop Grumman** | 2027 Facilities Industrial Engineer Intern - Baltimore MD | Baltimore, MD | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Baltimore/XMLNAME-2027-Facilities-Industrial-Engineer-Intern---Baltimore-MD_R10263252) | Dec 9 |
 | **Nucor** | Safety and Health Intern (Summer 2027) | Salt Lake City, UT | [Apply](https://jobs.nucor.com/job/Salt-Lake-City-Safety-and-Health-Intern-%28Summer-2027%29-UT-84104/1449345000/) | Dec 9 |
 | **OneFourTwo Design Group** | Architectural Intern (Summer 2027) | <details><summary>9 locations</summary>New York, NY<br>City of White Plains, NY<br>Richmond, VA<br>Raleigh, NC<br>Upper Merion Township, PA<br>Ponte Vedra Beach, FL<br>Houston, TX<br>Charlotte, NC<br>Atlanta, GA</details> | [Apply](https://job-boards.greenhouse.io/onefourtwo/jobs/4544480009) | Dec 9 |
 | **RS&H** | Civil Engineering Intern (Highway) - Summer 2027 | <details><summary>7 locations</summary>Fort Lauderdale, FL<br>Miami, FL<br>Dallas, TX<br>El Paso, TX<br>Houston, TX<br>San Antonio, TX<br>St. Charles, IL</details> | [Apply](https://careers-rsandh.icims.com/jobs/8302/job) | Dec 9 |
@@ -204,7 +207,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 | ↳ | Land Development Intern - Summer 2027 | Atlanta, GA | [Apply](https://careers-vhb.icims.com/jobs/6392/job) | Dec 7 |
 | ↳ | Water Resources Intern – Summer 2027 | Raleigh, NC | [Apply](https://careers-vhb.icims.com/jobs/7387/job) | Dec 7 |
 | ↳ | Geomatics Intern - Summer 2027 | Williamsburg, VA · Richmond, VA · Virginia Beach, VA | [Apply](https://careers-vhb.icims.com/jobs/6271/job) | Dec 7 |
-| **WSP** | Geotechnical Engineering Intern- Summer 2027 | Baltimore, MD · New York, NY · Saint Louis, MO | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100708) | Dec 7 |
+| **WSP** | Geotechnical Engineering Intern- Summer 2027 | Baltimore, MD · New York, NY | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100708) | Dec 7 |
 | **EMCOR** | Project Manager Co-op - Summer 2027, Columbus | Columbus, OH | [Apply](https://careers-emcorgroup.icims.com/jobs/58317/job) | Dec 6 |
 | ↳ | Project Manager Co-op - Summer 2027, Dayton | Dayton, OH | [Apply](https://careers-emcorgroup.icims.com/jobs/58316/job) | Dec 6 |
 | **Tighe & Bond** | Traffic / Transportation Engineering Internship - Roadway - Summer 2027 | Westfield, MA | [Apply](https://careers-tighebond.icims.com/jobs/1888/job) | Dec 6 |
@@ -228,7 +231,6 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Pape-Dawson, Florida** | 2027 Summer Internship- Construction Intern | Plano, TX · San Antonio, TX · Sonterra, Mexico | [Apply](https://papedawson.wd12.myworkdayjobs.com/PDE/job/San-Antonio---Sonterra/XMLNAME-2027-Summer-Internship--Construction-Intern_JR101881) | Dec 3 |
 | **Stantec** | Environmental Intern (Summer 2027) | Farmington Hills, MI | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009181) | Dec 3 |
 | **The American Housing Corporation** | Construction Management Internship (Spring & Summer 2027) | Austin, TX | [Apply](https://jobs.ashbyhq.com/american-housing/400c5fb1-bfa7-48b5-b127-3a73661ae102) | Dec 3 |
-| **The Federal Reserve System** | 2027 Summer Internship Program - Planning and Construction Intern | Atlanta, GA | [Apply](https://rb.wd5.myworkdayjobs.com/FRS/job/Atlanta-GA/XMLNAME-2027-Summer-Internship-Program---Planning-and-Construction-Intern_R-0000034086) | Dec 3 |
 | **The High Companies** | Estimating / Industrial Engineering Intern - Summer 2027 | Lancaster, PA | [Apply](https://recruiting.ultipro.com/HIG1003HIGH/JobBoard/36e34ed6-1416-4779-a66e-16418fbb23d7/OpportunityDetail?opportunityId=9379de23-de1a-4364-bb83-88a6b14c4e62) | Dec 3 |
 | **Toll Brothers** | 2027 Internship Program: Land Development Intern | <details><summary>4 locations</summary>Dallas, TX<br>Reston, VA<br>Reno, NV<br>Raleigh, NC</details> | [Apply](https://jobs-tollbrothers.icims.com/jobs/26243/job) | Dec 3 |
 | **Trane Technologies** | 2027 Construction Project Management Intern | Oklahoma City, OK · Mechanicsburg, PA · Willowbrook, IL | [Apply](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Oklahoma-City-Oklahoma/XMLNAME-2027-Construction-Project-Management-Intern_JR-15192-1) | Dec 3 |
@@ -258,6 +260,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **EMCOR** | Safety Intern - Summer 2027 | Raleigh, NC | [Apply](https://careers-emcorgroup.icims.com/jobs/57689/job) | Dec 1 |
 | **Kiewit** | Quality Intern Summer 2027 | Dallas, TX | [Apply](https://kiewitcareers.kiewit.com/job/Dallas-Quality-Intern-Summer-2027-TX-75201/1454779900/) | Dec 1 |
 | **MasTec** | Summer Internship 2027 | Dallas, TX | [Apply](https://mckcareers-mastec.icims.com/jobs/74757/job) | Dec 1 |
+| **Northrop Grumman** | 2027 Environmental Health and Safety Engineer Intern - Charlottesville VA | Charlottesville, VA | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Environmental-Health-and-Safety-Engineer-Intern---Charlottesville-VA_R10262497) | Dec 1 |
 | **Parsons** | Structural Engineering Intern - Summer 2027 | New York, NY | [Apply](https://parsons.wd5.myworkdayjobs.com/Search/job/US---NY-New-York/Structural-Engineering-Intern---Summer-2027_R189145) | Dec 1 |
 | **Provost & Pritchard** | 2027 Summer Internship | Clovis, CA | [Apply](https://ppeng.bamboohr.com/careers/101) | Dec 1 |
 | **Samet Corporation** | Summer 2027 Internship Program - Charleston, SC | North Charleston, SC | [Apply](https://jobs.ashbyhq.com/samet-corporation/f9efb12a-f511-4cbf-8cf7-8d563264d56f) | Dec 1 |
@@ -339,6 +342,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Consigli Construction** | Estimating Intern (Summer 2027) | Washington, DC · New Brunswick, NJ | [Apply](https://apply.workable.com/consigli-construction-1/j/BCB1DC2F6D/) | Nov 20 |
 | **Corning** | Environment, Health, and Safety Intern - Summer 2027 | Hickory, NC | [Apply](https://corningjobs.corning.com/job/Hickory-Environment%2C-Health%2C-and-Safety-Intern-Summer-2027-NC-28601/1452784500/) | Nov 20 |
 | **HNTB** | WED - 2027 New Grad Field Engineer I (For Current & Recent HNTB Interns Only) | Los Angeles, CA | [Apply](https://hntb.wd5.myworkdayjobs.com/HNTB_Careers/job/Los-Angeles-CA-Figueroa-Street/WED---2027-New-Grad-Field-Engineer-I--For-Current---Recent-HNTB-Interns-Only-_R-32557-1) | Nov 20 |
+| **Jones Lang LaSalle (JLL)** | AMGEN PDS Summer 2027 Internship - Juncos, PR | Juncos, PR | [Apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Juncos-PR/AMGEN-PDS-Summer-2027-Internship---Juncos--PR_REQ546153) | Nov 20 |
 | **Kiewit** | Field Engineer Intern - Northwest District, Heavy Civil (Summer 2027) | Vancouver, WA | [Apply](https://kiewitcareers.kiewit.com/job/Vancouver-Field-Engineer-Intern-Northwest-District%2C-Heavy-Civil-%28Summer-2027%29-WA-98660/1422893200/) | Nov 20 |
 | **RS&H** | Civil Field Engineering Inspection Intern (Summer 27) | <details><summary>9 locations</summary>Tampa, FL<br>Jacksonville, FL<br>Asheville, NC<br>El Paso, TX<br>Dallas, TX<br>Odessa, TX<br>Austin, TX<br>Tyler, TX<br>Houston, TX</details> | [Apply](https://careers-rsandh.icims.com/jobs/8305/job) | Nov 20 |
 | **TKDA** | 2027 Summer Intern - Structural Engineering, Rail | Bloomington, MN | [Apply](https://jobs.lever.co/tkda/f5335a91-b3ff-4aef-ae2d-ce5ea0c2e8af) | Nov 20 |
@@ -375,10 +379,11 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Kinder Morgan** | 2027 BOLT Intern – Engineering (Integrity-OSG) | Houston, TX | [Apply](https://college-kindermorgan.icims.com/jobs/7190/job) | Nov 18 |
 | **Mohawk Industries** | Sustainability Intern - Summer 2027 | Calhoun, GA | [Apply](https://careers.mohawkind.com/mohawk/job/Calhoun-Sustainability-Intern-Summer-2027-Geor-30701/1451875900/) | Nov 18 |
 | **Murray Company** | Construction Project Engineer Intern – Summer 2027 | Des Moines, IA | [Apply](https://murrayco.bamboohr.com/careers/87) | Nov 18 |
-| **RETTEW** | Civil Engineering Internship (LD)- Summer 2027 | Allentown, PA | [Apply](https://recruiting.paylocity.com/recruiting/jobs/details/4676105) | Nov 18 |
 | **Wabtec** | Summer 2027 Environmental Health & Safety Internship | Erie, PA | [Apply](https://jobs.smartrecruiters.com/Wabtec/3743990016939818) | Nov 18 |
 | **Wade Trim** | Engineer Summer Intern - #3085.12 | Palm Bay, FL | [Apply](https://jobs.lever.co/wadetrim/06a4a1b1-466a-4d9d-8419-4ff50cb4a0cc) | Nov 18 |
+| **AtkinsRéalis** | Civil Engineering Intern - Summer 2027 | Gaylord, MI · Canton, NY | [Apply](https://slihrms.wd3.myworkdayjobs.com/Careers/job/USMIGaylord814-South-Otsego-Avenue/Civil-Engineering-Intern---Summer-2027_R-171902) | Nov 17 |
 | **EMCOR** | Construction Management Intern - Summer 2027 | Wilmington, NC | [Apply](https://careers-emcorgroup.icims.com/jobs/55577/job) | Nov 17 |
+| **Northrop Grumman** | 2027 Environmental Health and Safety Engineer Intern - Sunnyvale CA | Sunnyvale, CA | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Environmental-Health-and-Safety-Engineer-Intern---Sunnyvale-CA_R10261033) | Nov 17 |
 | **Parsons** | Civil Engineering (Transportation) Intern - Summer 2027 | Richardson, TX · Houston, TX | [Apply](https://parsons.wd5.myworkdayjobs.com/Search/job/US---TX-Richardson/Civil-Engineering--Transportation--Intern---Summer-2027_R188763) | Nov 17 |
 | **Stantec** | Civil/Environmental Engineering Co-op/Intern – Water (Summer 2027) | <details><summary>5 locations</summary>Virginia Beach, VA<br>Richmond, VA<br>Williamsburg, VA<br>Fairfax, VA<br>Washington, DC</details> | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008928) | Nov 17 |
 | **Wade Trim** | Engineer Summer Intern - #3084 | Buford, GA | [Apply](https://jobs.lever.co/wadetrim/fddb68e8-4847-4677-998f-db6e983307d7) | Nov 17 |
@@ -415,6 +420,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Shimmick** | Electrical Engineer Intern- Summer 2027 | California | [Apply](https://careers-shimmick.icims.com/jobs/3096/job) | Nov 12 |
 | **WSP** | Planning Intern - Summer 2027 | Philadelphia, PA | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99352) | Nov 12 |
 | **American Transmission Co** | Intern - Civil Engineering Summer 2027 | Cottage Grove, WI · De Pere, WI · City of Pewaukee, WI | [Apply](https://atcllc.wd5.myworkdayjobs.com/atcllc/job/pewaukee-wi/intern---engineering-summer-2027_r0003304) | Nov 11 |
+| **AtkinsRéalis** | Structural Engineering Intern - Summer 2027 | East Lansing, MI | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/usmilansing3100-west-road/structural-engineering-intern---summer-2027_r-171365) | Nov 11 |
 | **Fehr & Peers** | Transportation Internship (Summer 2027) | <details><summary>15 locations</summary>Portland, OR<br>Seattle, WA<br>Dallas, TX<br>Roseville, CA<br>Sacramento, CA<br>Los Angeles, CA<br>Orange, CA<br>Orlando, FL<br>Washington, DC<br>Riverside, CA<br>San Francisco, CA<br>Oakland, CA<br>San Jose, CA<br>Walnut Creek, CA<br>San Diego, CA</details> | [Apply](https://jobs.lever.co/fehrandpeers/46994aaf-a1cd-4789-a611-e27a60296cf4) | Nov 11 |
 | **Freese and Nichols** | Summer 2027 Internship - Construction Management | Houston, TX (remote) | [Apply](https://freese.wd1.myworkdayjobs.com/freese_nichols_external/job/houston-texas/summer-2027-internship---construction-management_jr104018) | Nov 11 |
 | **Granite Construction** | Engineer Intern - Summer 2027 | Santa Rosa, CA · The Dalles, OR | [Apply](https://granite.wd1.myworkdayjobs.com/careers/job/santa-rosa-california/engineer-intern---summer-2027_r0000008114-1) | Nov 11 |
@@ -439,7 +445,6 @@ Newest roles first. Date Posted = when the employer posted the role.
 | ↳ | 2027 Construction Materials and Geotechnical Engineering Interns | Waukesha, WI | [Apply](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16265) | Nov 10 |
 | **Jones Lang LaSalle (JLL)** | Architecture / Engineering Summer 2027 Internship | New York, NY | [Apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/new-york-ny/architecture---engineering-summer-2027-internship_req544579) | Nov 10 |
 | ↳ | Project & Development Services Summer 2027 Internship - Nashville, TN | Nashville, TN | [Apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/nashville-tn/project---development-services-summer-2027-internship---nashville--tn_req544847) | Nov 10 |
-| **Michael Baker International** | Civil Engineering Intern, Rotational Program - Summer 2027 | Harrisburg, PA | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310189) | Nov 10 |
 | **Parsons** | Architecture Intern - Summer 2027 | San Antonio, TX | [Apply](https://parsons.wd5.myworkdayjobs.com/search/job/us---tx-san-antonio/architecture-intern---summer-2027_r188309) | Nov 10 |
 | **PND Engineers** | 2027 Summer Civil Engineering Intern | Anchorage, AK | [Apply](https://pndengineers1.bamboohr.com/careers/105) | Nov 10 |
 | **Skanska** | CAD Summer 2027 Intern | Virginia Beach, VA | [Apply](https://careers-skanska.icims.com/jobs/10129/job) | Nov 10 |
@@ -508,12 +513,11 @@ Newest roles first. Date Posted = when the employer posted the role.
 | ↳ | Summer Intern - Structural Engineering | <details><summary>5 locations</summary>Chicago, IL<br>Los Angeles, CA<br>San Francisco, CA<br>Washington, DC<br>New York, NY</details> | [Apply](https://som.wd5.myworkdayjobs.com/External/job/Chicago/Summer-Intern---Structural-Engineering_R-4201) | Nov 2 |
 | **STV** | Architecture Intern - Summer 2027 | Los Angeles, CA · San Francisco, CA | [Apply](https://stvinc.wd5.myworkdayjobs.com/stv/job/south-flower-street-los-angeles-california/architecture-intern---summer-2027_jr6442) | Nov 2 |
 | **Kiewit** | Field/Office Engineer Intern - Eastern District (Summer 2027) | Woodcliff Lake, NJ | [Apply](https://kiewitcareers.kiewit.com/job/Woodcliff-Lake-FieldOffice-Engineer-Intern-Eastern-District-%28Summer-2027%29-NJ-07677/1416815300/) | Nov 1 |
-| ↳ | Field Engineer Intern - Power Market (Summer 2027) | Lenexa, KS | [Apply](https://kiewitcareers.kiewit.com/job/Lenexa-Field-Engineer-Intern-Power-Market-%28Summer-2027%29-KS/1415759600/) | Oct 31 |
+| ↳ | Field Engineer Intern - Heavy Civil - Central District (Summer 2027) | Lone Tree, CO | [Apply](https://kiewitcareers.kiewit.com/job/Lone-Tree-Field-Engineer-Intern-Heavy-Civil-Central-District-%28Summer-2027%29-CO-80112/1426596700/) | Oct 31 |
 | ↳ | Field/Office Engineer Intern - Kiewit Bridge and Marine District (Summer 2027) | Vancouver, WA | [Apply](https://kiewitcareers.kiewit.com/job/Vancouver-FieldOffice-Engineer-Intern-Kiewit-Bridge-and-Marine-District-%28Summer-2027%29-WA-98660/1426178200/) | Oct 30 |
 | **MasTec** | Field Engineer Internship - Summer 2027 | Rockford, IL | [Apply](https://rblcareers-mastec.icims.com/jobs/71249/job) | Oct 30 |
 | **Parsons** | Bridge Engineering Intern - Summer 2027 | Boston, MA · Centreville, VA · Baltimore, MD | [Apply](https://parsons.wd5.myworkdayjobs.com/search/job/us---ma-boston/bridge-engineering-intern---summer-2027_r188076) | Oct 30 |
 | ↳ | Roadway Engineering Intern - Summer 2027 | Boston, MA · Centreville, VA · Fort Lauderdale, FL | [Apply](https://parsons.wd5.myworkdayjobs.com/search/job/us---ma-boston/roadway-engineering-intern---summer-2027_r188075) | Oct 30 |
-| **Stantec** | Water Resources Intern/Co-op – Environmental Services (Summer 2027) | Richmond, VA | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008644) | Oct 30 |
 | **ABB** | 2027 Discovery Health, Safety and Environment (HSE) Rotational Program | Pinetops, NC · Selmer, TN | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/selmer-tennessee-usa/xmlname-2027-discovery-hse--health--safety-and-environment--_jr00049421) | Oct 29 |
 | **Acuity Inc.** | Illumination Engineering Intern (Summer 2027) | Denver, CO | [Apply](https://careers.acuityinc.com/job/Wheat-Ridge-Illumination-Engineering-Intern-%28Summer-2027%29-CO-80033/1444969400/) | Oct 29 |
 | **Fluor** | Construction Engineering Aide I- Summer Internship | Lebanon, IN | [Apply](https://careers.fluor.com/careers/job/1099556889731) | Oct 29 |
@@ -528,7 +532,6 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Walmart** | (USA) 2007 Summer Corporate Intern: Construction Project Management Intern | Bentonville, AR | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Always-AR-Bentonville-Home-Office/XMLNAME--USA--2007-Summer-Corporate-Intern---Construction-Project-Management-Intern_R-2690396) | Oct 29 |
 | ↳ | (USA) 2027 Summer Corporate Intern: Construction Project Management Intern | Bentonville, AR | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Always-AR-Bentonville-Home-Office/XMLNAME--USA--2027-Summer-Corporate-Intern---Construction-Project-Management-Intern_R-2690400) | Oct 29 |
 | **ABB** | Health, Safety & Environment Intern Mebane, NC - Summer | Mebane, NC | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/usa-nc-mebane/health--safety---environment-intern-mebane--nc---summer_jr00049799) | Oct 28 |
-| **Hanson Inc** | 2027 Transportation Civil Engineering Internship (Tallahassee) | Tallahassee, FL | [Apply](https://hansoninc.wd501.myworkdayjobs.com/HPS/job/Tallahassee-FL/XMLNAME-2027-Transportation-Civil-Engineering-Internship--Tallahassee-_R2119-1) | Oct 28 |
 | **HNTB** | Intern - Transportation Planning (Summer 2027) | Bellevue, WA · Seattle, WA | [Apply](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/seattle-wa-downtown/intern---transportation-planning--summer-2027-_r-32221-1) | Oct 28 |
 | **Parsons** | Civil Engineering Intern - Summer 2027 | Troy, MI | [Apply](https://parsons.wd5.myworkdayjobs.com/search/job/us---mi-troy/civil-engineering-intern---summer-2027_r187946) | Oct 28 |
 | ↳ | Transportation Engineering Intern - Summer 2027 | Louisville, KY · Lexington, KY | [Apply](https://parsons.wd5.myworkdayjobs.com/search/job/us---ky-louisville/transportation-engineering-intern---summer-2027_r187975) | Oct 28 |
@@ -566,6 +569,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 | ↳ | Bridge Intern, Summer 2027 | Boston, MA | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310092) | Oct 21 |
 | **Stantec** | Structural Engineering Intern - Buildings (Summer 2027) | <details><summary>6 locations</summary>Raleigh, NC<br>Houston, TX<br>Dallas, TX<br>San Diego, CA<br>Los Angeles, CA<br>Sacramento, CA</details> | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008423) | Oct 21 |
 | ↳ | Process Mechanical Engineering Intern - Water (Summer 2027) | Phoenix, AZ | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008324) | Oct 21 |
+| **ABB** | 2027 Discovery HSE (Health, Safety and Environment ) | Selmer, TN · Pinetops, NC · Mebane, NC | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/usa-nc-mebane/xmlname-2027-discovery-hse--health--safety-and-environment--_jr00049421) | Oct 20 |
 | **Constellation Energy** | 2027 Environmental Intern - Geysers | Middletown, CA | [Apply](https://careers-constellationenergy.icims.com/jobs/140246/job) | Oct 20 |
 | **Legence** | Plumbing Engineering Internship - AMA - 2027 | Los Angeles, CA | [Apply](https://jobs.dayforcehcm.com/en-us/legence/studentportal/jobs/35088) | Oct 20 |
 | **Parametrix** | Internship Opportunities - Summer 2027 | <details><summary>11 locations</summary>Sandy, UT<br>Spokane, WA<br>Bend, OR<br>Boise, ID<br>Portland, OR<br>Puyallup, WA<br>Seattle, WA<br>Emeryville, CA<br>Albuquerque, NM<br>Las Vegas, NV<br>Park Ridge, IL</details> | [Apply](https://job-boards.greenhouse.io/parametrix/jobs/4459794009) | Oct 20 |
@@ -616,6 +620,8 @@ Newest roles first. Date Posted = when the employer posted the role.
 | ↳ | Intern - Aviation Planning (Summer 2027) | Boston, MA · San Francisco, CA | [Apply](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/san-francisco-ca/intern---aviation-planning--summer-2027-_r-31977-1) | Oct 13 |
 | **Howmet Aerospace** | Intern - Health & Safety Engineer - Whitehall, MI (Summer 2027) | Whitehall, MI | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/119920) | Oct 13 |
 | **Michael Baker International** | Civil Engineering Intern, Federal - Summer 2027 | Jacksonville, FL | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310064) | Oct 13 |
+| **AtkinsRéalis** | Rail Systems Project Delivery Engineering Intern – Summer 2027 | San Francisco, CA | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/uscasan-francisco580-california-street/rail-systems-project-delivery-engineering-intern---summer-2027_r-165974-1) | Oct 12 |
+| ↳ | Water Engineering Intern - Summer 2027 | Costa Mesa, CA · San Diego, CA | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/uscalos-angeles801-s-grand-avenue/water-engineering-intern---summer-2027_r-162270-1) | Oct 12 |
 | **Blattner Energy Inc** | Field Engineer Internship (Summer 2027) | United States | [Apply](https://blattner.wd5.myworkdayjobs.com/blattnerenergy/job/united-states/field-engineer-internship--summer-2027-_r8267-1) | Oct 12 |
 | **HDR** | Site Civil Intern (Summer 2027) | Greenville, SC · Charleston, SC | [Apply](https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=791821&lang=en) | Oct 12 |
 | **Parsons** | Drainage Engineering Intern - Summer 2027 | Centreville, VA | [Apply](https://parsons.wd5.myworkdayjobs.com/search/job/us---va-centreville/drainage-engineering-intern---summer-2027_r187149-1) | Oct 12 |
@@ -623,9 +629,9 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Stantec** | Bridge Design Intern - Infrastructure (Summer 2027) | Columbia, SC | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008240) | Oct 12 |
 | **Watts Water** | EHS/Safety Intern, Summer 2027 | Village of Germantown, WI · Menomonee Falls, WI | [Apply](https://wattswater.wd5.myworkdayjobs.com/intern-external/job/menomonee-falls-wi/ehs-safety-intern--summer--fall-2027_10017710) | Oct 12 |
 | **State of Nebraska** | Summer Engineering Intern - District 8 - Ainsworth and Valentine | Ainsworth, NE · Valentine, NE | [Apply](https://son.wd108.myworkdayjobs.com/nebraskastatecareers/job/ainsworth-ne/summer-engineering-intern---district-8---ainsworth-and-valentine_jr2026-00029799) | Oct 11 |
-| ↳ | Summer Engineering Intern - District 6 - North Platte | North Platte, NE | [Apply](https://son.wd108.myworkdayjobs.com/nebraskastatecareers/job/north-platte-ne/summer-engineering-intern---district-6---north-platte_jr2026-00029798) | Oct 11 |
 | ↳ | Summer Engineering Intern - District 3 - Norfolk | Norfolk, NE | [Apply](https://son.wd108.myworkdayjobs.com/nebraskastatecareers/job/norfolk-ne/summer-engineering-intern---district-3---norfolk_jr2026-00029795) | Oct 11 |
 | **AtkinsRéalis** | Project Services Analyst Intern - Summer 2027 | Philadelphia, PA | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/uspaphiladelphia/project-services-analyst-intern---summer-2027_r-160363-1) | Oct 9 |
+| ↳ | Aviation Civil Engineering Intern - Summer 2027 | Philadelphia, PA · Orlando, FL | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/uspaphiladelphia/aviation-civil-engineering-intern---summer-2027_r-160755-1) | Oct 9 |
 | **D.R. Horton** | Summer 2027 Multifamily Construction Intern | Charlotte, NC | [Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=269904&lang=en) | Oct 9 |
 | **Danaher Corporation** | Regulatory Compliance Intern - Summer 2027 | Logan, UT | [Apply](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/logan-utah-united-states/regulatory-compliance-intern---summer-2027_r1319127) | Oct 9 |
 | **Stantec** | Geological/Environmental Engineering Intern - Energy & Resources (Summer 2027) | Denver, CO | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008076) | Oct 9 |
@@ -646,6 +652,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 | ↳ | Summer 2027 Safety Intern - Buffalo | Buffalo, NY | [Apply](https://turnerconstruction.csod.com/ux/ats/careersite/1/home/requisition/21918?c=turnerconstruction) | Oct 7 |
 | **Wilson Construction Co.** | Construction Project Management Intern - Summer 2027 | Canby, OR | [Apply](https://wilsonconst.bamboohr.com/careers/295) | Oct 7 |
 | **Consigli Construction** | Field Operations Intern (Summer 2027) | Lewiston, ME · City of Utica, NY | [Apply](https://apply.workable.com/consigli-construction-1/j/43AD2ECEBF/) | Oct 6 |
+| ↳ | Project Management Intern (Summer 2027) | Waterville, ME · Williamstown, MA · City of Utica, NY | [Apply](https://apply.workable.com/consigli-construction-1/j/86B54BB911/) | Oct 6 |
 | **HNTB** | Intern Engineer- Summer 2027 | Salt Lake City, UT | [Apply](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/salt-lake-city-ut/intern-engineer--summer-2027_r-31734-1) | Oct 6 |
 | **JRM Construction Management** | Construction Management Intern - Summer 2027 | Boca Raton, FL | [Apply](https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4719359006) | Oct 6 |
 | **Manitowoc** | Intern Summer 2027 - Maintenance | Antrim Township, PA | [Apply](https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3324) | Oct 6 |
@@ -690,12 +697,12 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Stantec** | Project Coordinator Intern - Infrastructure (Summer 2027) | Burlington, MA | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008055) | Sep 30 |
 | **Michael Baker International** | Aviation Intern, Summer 2027 | Tampa, FL | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309877) | Sep 29 |
 | **S. W. Cole Engineering** | Intern - Construction Services - 2027 - Londonderry | Londonderry, NH | [Apply](https://swcole.bamboohr.com/careers/475) | Sep 29 |
-| **AtkinsRéalis** | Structural Engineering Intern – Summer 2027 | Bothell, WA | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/uswabothell/structural-engineering-intern---summer-2027_r-162449-1) | Sep 28 |
+| **AtkinsRéalis** | Structural Engineering Intern – Summer 2027 | Denver, CO · Bothell, WA | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/uscodenver/structural-engineering-intern---summer-2027_r-161182-1) | Sep 28 |
 | **EMCOR** | Project Manager Co-op - Summer 2027 | Cincinnati, OH | [Apply](https://careers-emcorgroup.icims.com/jobs/52702/job) | Sep 28 |
 | **Granite Construction** | 2027 Summer Project Engineer Internship | Kennewick, WA | [Apply](https://granite.wd1.myworkdayjobs.com/careers/job/Kennewick-Washington/XMLNAME-2027-Summer-Project-Engineer-Internship_R0000008229) | Sep 28 |
 | **HNTB** | Construction Project & Program Management Intern (Summer 2027) | San Jose, CA | [Apply](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/san-jose-ca/construction-project---program-management-intern--summer-2027-_r-31763-1) | Sep 28 |
 | ↳ | WED - Intern Civil Engineer (Summer 2027) (For Current & Recent HNTB Interns Only) | Los Angeles, CA | [Apply](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/los-angeles-ca-figueroa-street/wed---intern-civil-engineer--summer-2027---for-current---recent-hntb-interns-only-_r-31766) | Sep 28 |
-| **Langan Engineering & Environmental Services** | Intern/Co-op – Traffic Engineering (Summer 2027) | New York, NY · Miami, FL | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4421070009) | Sep 28 |
+| **Langan Engineering & Environmental Services** | Intern/Co-op – Traffic Engineering (Summer 2027) | New York, NY | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4421070009) | Sep 28 |
 | ↳ | Intern/Co-op – Geotechnical Engineering (Summer 2027) | Houston, TX | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4419508009) | Sep 28 |
 | **Legence** | Project Engineer Intern Summer 2027 | San Jose, CA | [Apply](https://jobs.dayforcehcm.com/en-us/legence/studentportal/jobs/34458) | Sep 28 |
 | **Turner Construction** | Summer 2027 - Safety Intern Socal | Irvine, CA | [Apply](https://turnerconstruction.csod.com/ux/ats/careersite/1/home/requisition/21709?c=turnerconstruction) | Sep 28 |
@@ -703,13 +710,15 @@ Newest roles first. Date Posted = when the employer posted the role.
 | ↳ | Summer 2027 Safety Intern - Northern CA Sacramento | Sacramento, CA | [Apply](https://turnerconstruction.csod.com/ux/ats/careersite/1/home/requisition/21706?c=turnerconstruction) | Sep 28 |
 | ↳ | Summer 2027 Safety Intern - San Diego | San Diego, CA | [Apply](https://turnerconstruction.csod.com/ux/ats/careersite/1/home/requisition/21708?c=turnerconstruction) | Sep 28 |
 | **HNTB** | Construction Management Intern- Summer 2027 | Salt Lake City, UT | [Apply](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/salt-lake-city-ut/construction-management-intern--summer-2027_r-31735-1) | Sep 27 |
+| **AtkinsRéalis** | Bridge Engineering Intern – Summer 2027 | Orlando, FL | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/usflorlando482-s-keller-rd/bridge-engineering-intern---summer-2027_r-164421) | Sep 25 |
 | **Bedrock Robotics** | 2027 Internship Safety Engineer, Agentic Safety Case Assessment | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/bedrock-robotics/cb06dc4f-3e78-4546-897d-b39ba12a9178) | Sep 25 |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Traffic Engineering (Summer 2027) | Austin, TX | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4417717009) | Sep 25 |
 | ↳ | Intern/Co-op - Highway/Roadway Engineering (Summer 2027) | Austin, TX | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4417846009) | Sep 25 |
 | **Welltower** | Summer ’27 Intern - Capital Projects | <details><summary>7 locations</summary>Chicago, IL<br>Portland, OR<br>Frisco, TX<br>Detroit, MI<br>Seattle, WA<br>San Francisco, CA<br>Florham Park, NJ</details> | [Apply](https://recruiting.ultipro.com/WEL1008WLLT/JobBoard/30969ce4-3b7e-40a6-b86c-34d3616fe0ed/OpportunityDetail?opportunityId=18c15e6b-db26-40c7-842f-8e8bcbe611d6) | Sep 25 |
 | **Zurn Elkay Water Solutions Corporation** | Environmental Health and Safety Intern (Summer 2027) | <details><summary>14 locations</summary>Ann Arbor, MI<br>Jasper, IN<br>Minneapolis, MN<br>Buffalo, NY<br>Detroit, MI<br>Chicago, IL<br>Freeport, IL<br>Philadelphia, PA<br>New York, NY<br>Pittsburgh, PA<br>Clinton, IA<br>Erie, PA<br>Savanna, IL<br>Cleveland, OH</details> | [Apply](https://elkay.wd1.myworkdayjobs.com/elkay_external/job/freeport-il/environmental-health-and-safety-intern--summer-2027-_req-020153) | Sep 25 |
-| **AtkinsRéalis** | Transportation Planning Intern - Summer 2027 | Orlando, FL | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/usflorlando482-s-keller-rd/transportation-planning-intern---summer-2027_r-161780) | Sep 24 |
-| ↳ | Aviation Civil Engineering Intern - Summer 2027 | Orlando, FL | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/usflorlando482-s-keller-rd/aviation-civil-engineering-intern---summer-2027_r-162559) | Sep 24 |
+| **AtkinsRéalis** | R-159397 ITS/Traffic Engineering Intern - Summer 2027 | Tampa, FL | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/usfltampa4030-west-boy-scout-boulevard/r-159397-its-traffic-engineering-intern---summer-2027_r-159398-1) | Sep 24 |
+| ↳ | Transportation Planning Intern - Summer 2027 | Orlando, FL | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/usflorlando482-s-keller-rd/transportation-planning-intern---summer-2027_r-161780) | Sep 24 |
+| ↳ | Architecture Intern - Summer 2027 | Alexandria, VA | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/usvaalexandria1925-ballenger-ave-suite-400/architecture-intern---summer-2027_r-162315-1) | Sep 24 |
 | **CRB** | Architectural Intern (Summer 2027) | Kansas City, MO | [Apply](https://jobs.smartrecruiters.com/CRB/744000151699729) | Sep 24 |
 | **Cummins** | Health, Safety & Environment - Summer Internship Positions | Columbus, IN | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2437594) | Sep 24 |
 | ↳ | Environmental Summer Internship Positions | Columbus, IN | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2437305) | Sep 24 |
@@ -733,43 +742,21 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **RS&H** | Civil Engineering Intern - Summer 2027 | Glen Allen, VA · Verona, VA | [Apply](https://careers-rsandh.icims.com/jobs/8230/job) | Sep 23 |
 | ↳ | Civil Engineering Intern (Water Resources) - Summer 2027 | San Antonio, TX | [Apply](https://careers-rsandh.icims.com/jobs/8201/job) | Sep 23 |
 | **South Dakota Science and Technology** | Summer 2027 Internship - Environmental, Safety & Health | Lead, SD | [Apply](https://recruiting.paylocity.com/recruiting/jobs/details/4510358) | Sep 23 |
-| **AtkinsRéalis** | ITS & Traffic Engineering Intern - Summer 2027 | Austin, TX · El Paso, TX | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/ustxaustin11801-domain-blvd/its---traffic-engineering-intern---summer-2027_r-164011-1) | Sep 22 |
-| **Dallas Fort Worth International (DFW) Airport** | 2027 Undergraduate Internship - Environmental Technical Projects | Texas | [Apply](https://dfwairport.wd5.myworkdayjobs.com/external/job/dfw-intl-airport-board/xmlname-2027-undergraduate-internship---environmental-technical-projects_jr102144) | Sep 22 |
-| **Faith Technologies** | FTI Summer Intern - Kansas City, KS | Olathe, KS | [Apply](https://faithtechnologies.wd1.myworkdayjobs.com/FTI/job/KS---Olathe/FTI-Summer-Intern---Kansas-City--KS_R12006-1) | Sep 22 |
-| **Henkel** | Capital Project Management Intern - Summer 2027 | Memphis, TN | [Apply](https://henkel.csod.com/ux/ats/careersite/1/home/requisition/87491?c=henkel) | Sep 22 |
-| **HITT Contracting** | Commercial Construction Intern - 2027 | Falls Church, VA | [Apply](https://hitt.wd503.myworkdayjobs.com/HITT/job/Falls-Church-VA/Commercial-Construction-Intern---2027_JR102891) | Sep 22 |
 | **Raths, Raths & Johnson** | Architect Intern - Summer 2027 (Grand Rapids) | Grand Rapids, MI | [Apply](https://apply.workable.com/raths-raths-and-johnson/j/EE820E19CE/) | Sep 22 |
-| **Stantec** | Transportation Co-op/Intern - Fuel System (Summer 2027) | Portland, ME · Auburn, NH | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007908) | Sep 22 |
 | **Trilon Group** | Environmental Intern - Summer 2027 | Waynesburg, PA | [Apply](https://trilongroup.pinpointhq.com/en/postings/9e2f950a-0fbf-4562-b3fc-a322782ff857) | Sep 22 |
 | ↳ | Construction Engineering Intern - Summer 2027 | Cleveland, OH | [Apply](https://trilongroup.pinpointhq.com/en/postings/6915e39e-2762-43f4-8d4e-55503830c456) | Sep 22 |
 | ↳ | Civil Engineering Intern - Summer 2027 | Columbus, OH | [Apply](https://trilongroup.pinpointhq.com/en/postings/8d0595a0-6c37-4630-b26a-07c2acc1c2f4) | Sep 22 |
 | ↳ | Geotechnical Engineering Intern - Summer 2027 | Michigan | [Apply](https://trilongroup.pinpointhq.com/en/postings/ca09f067-b2b2-4c3f-8807-3780863d1bff) | Sep 22 |
-| **AtkinsRéalis** | Civil Engineering Intern – Summer 2027 | Henderson, NV | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/usnvhenderson/civil-engineering-intern---summer-2027_r-162933-1) | Sep 21 |
-| ↳ | Roadway Design Engineering Intern - Summer 2027 | Raleigh, NC | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/usncraleigh1616-east-mill-brook-road/roadway-design-engineering-intern---summer-2027_r-162556) | Sep 21 |
-| **Clean Harbors** | Chemist Intern IS \| Summer 2027 | Sumter, SC | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/165145) | Sep 21 |
-| **HITT Contracting** | Commercial Construction Intern - Summer 2027 | Austin, TX | [Apply](https://hitt.wd503.myworkdayjobs.com/HITT/job/Austin-TX/Commercial-Construction-Intern---Summer-2027_JR102804-1) | Sep 21 |
-| **Kent Companies** | 2027 DFW Internship | Lewisville, TX | [Apply](https://apply.workable.com/kent-companies/j/185CC28EE5/) | Sep 21 |
-| ↳ | 2027 DFW Safety Internship | Lewisville, TX | [Apply](https://apply.workable.com/kent-companies/j/DF72102CA2/) | Sep 21 |
-| ↳ | 2027 GR Internship | Grand Rapids, MI | [Apply](https://apply.workable.com/kent-companies/j/AD932C165B/) | Sep 21 |
-| ↳ | 2027 GR Safety Internship | Grand Rapids, MI | [Apply](https://apply.workable.com/kent-companies/j/7497940491/) | Sep 21 |
-| **Parsons** | Construction Engineering Intern - Summer 2027 | Westminster, CO | [Apply](https://parsons.wd5.myworkdayjobs.com/search/job/us---co-westminster/construction-engineering-intern---summer-2027_r185972) | Sep 21 |
-| **Rosendin Electric** | 2027 - Summer Internship - Construction Management (North Carolina) | Charlotte, NC | [Apply](https://rosendin.wd1.myworkdayjobs.com/Careers/job/Office-NC-Charlotte/XMLNAME-2027---Summer-Internship---Construction-Management--North-Carolina-_JR106565) | Sep 21 |
-| ↳ | 2027 Summer Internship - Construction Management (Arizona) | Phoenix, AZ · Tempe, AZ | [Apply](https://rosendin.wd1.myworkdayjobs.com/Careers/job/Office-AZ-Tempe/XMLNAME-2027-Summer-Internship---Construction-Management--Arizona-_JR106553) | Sep 21 |
-| ↳ | 2027 Summer Internship - Construction Management (Mississippi) | Meridian, MS | [Apply](https://rosendin.wd1.myworkdayjobs.com/Careers/job/LPG-MS-Meridian/XMLNAME-2027-Summer-Internship---Construction-Management--Mississippi-_JR106548) | Sep 21 |
-| ↳ | 2027 Summer Internship - Construction Management (Northern California) | <details><summary>5 locations</summary>Sacramento, CA<br>San Francisco, CA<br>San Jose, CA<br>Concord, CA<br>Los Angeles, CA</details> | [Apply](https://rosendin.wd1.myworkdayjobs.com/Careers/job/Office-CA-Concord/XMLNAME-2027-Summer-Internship---Construction-Management--Northern-California-_JR106537) | Sep 21 |
-| ↳ | 2027 Summer Internship - Construction Management (Southern California) | South Gate, CA | [Apply](https://rosendin.wd1.myworkdayjobs.com/Careers/job/Office-CA-Southern-California/XMLNAME-2027-Summer-Internship---Construction-Management--Southern-California-_JR106544) | Sep 21 |
-| ↳ | 2027 Summer Internship - Construction Management (Virginia) | Richmond, VA · Sterling, VA | [Apply](https://rosendin.wd1.myworkdayjobs.com/Careers/job/Office-VA-Sterling/XMLNAME-2027-Summer-Internship---Construction-Management--Virginia-_JR106539) | Sep 21 |
-| ↳ | 2027 Summer Internship - Safety (Anaheim, California) | South Gate, CA | [Apply](https://rosendin.wd1.myworkdayjobs.com/Careers/job/Office-CA-Southern-California/XMLNAME-2027-Summer-Internship---Safety--Anaheim--California-_JR106555) | Sep 21 |
-| ↳ | 2027 Summer Internship - Safety (Mississippi) | Meridian, MS | [Apply](https://rosendin.wd1.myworkdayjobs.com/Careers/job/LPG-MS-Meridian/XMLNAME-2027-Summer-Internship---Safety--Mississippi-_JR106559) | Sep 21 |
-| ↳ | 2027 Summer Internship - Safety (Reno, Nevada) | Reno, NV | [Apply](https://rosendin.wd1.myworkdayjobs.com/Careers/job/Office-NV-Reno/XMLNAME-2027-Summer-Internship---Safety--Reno--Nevada-_JR106556) | Sep 21 |
-| ↳ | 2027 Summer Internship - Safety (Texas) | <details><summary>4 locations</summary>El Paso, TX<br>Abilene, TX<br>Childress, TX<br>Pflugerville, TX</details> | [Apply](https://rosendin.wd1.myworkdayjobs.com/Careers/job/LPG-TX-Abilene/XMLNAME-2027-Summer-Internship---Safety--Texas-_JR106561) | Sep 21 |
-| **WSP** | Water Resources Engineering- Summer 2027 | Raleigh, NC | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/95776) | Sep 21 |
 | **Ulteig** | Summer 2027 CADD Intern- Substation | <details><summary>9 locations</summary>Saint Paul, MN<br>Hiawatha, IA<br>Sioux Falls, SD<br>Austin, TX<br>Fargo, ND<br>Detroit Lakes, MN<br>Billings, MT<br>Greenwood Village, CO<br>Boise, ID</details> | [Apply](https://recruiting2.ultipro.com/ULT1008ULTE/JobBoard/71bc1da6-c7b0-4b37-9f7b-076d7d68c57b/OpportunityDetail?opportunityId=ed6787a5-55be-4fca-ad79-a94217c97a62) | Sep 9 |
 
 ## Research & Lab
 
 | Company | Role | Location | Apply | Date Posted |
 |---|---|---|---|---|
+| **Genentech** | 2027 Summer Intern - Hybrid position in Computational Biology and Research Oncology | South San Francisco, CA | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Hybrid-position-in-Computational-Biology-and-Research-Oncology_202611-130351) | Dec 21 |
+| **Seagate Technology** | Summer Intern - Ferroelectric Data Storage Modeling (PhD) | Bloomington, MN | [Apply](https://seagatecareers.com/job/Bloomington-Summer-Intern-Ferroelectric-Data-Storage-Modeling-%28PhD%29-MN/1460317900/) | Dec 21 |
+| ↳ | Summer Intern - GPU-Accelerated Atomistic Magnetic Modeling (PhD) | Bloomington, MN | [Apply](https://seagatecareers.com/job/Bloomington-Summer-Intern-GPU-Accelerated-Atomistic-Magnetic-Modeling-%28PhD%29-MN/1460325700/) | Dec 21 |
+| ↳ | Summer Intern - Advanced Data Storage Micromagnetic Modeler (PhD) | Bloomington, MN | [Apply](https://seagatecareers.com/job/Bloomington-Summer-Intern-Advanced-Data-Storage-Micromagnetic-Modeler-%28PhD%29-MN/1460321900/) | Dec 21 |
 | **Bristol Myers Squibb** | Summer 2027 Intern, Cell Therapy Drug Product Process Development | Seattle, WA | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Seattle-400-Dexter---WA---US/Summer-2027-Intern--Cell-Therapy-Drug-Product-Process-Development_R1609738) | Dec 18 |
 | **Genentech** | 2027 Summer Intern - Translational Medicine - OMNI | South San Francisco, CA | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Medicine---OMNI_202611-130281) | Dec 18 |
 | ↳ | 2027 Summer Intern - Biochemical Cellular Pharmacology | South San Francisco, CA | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Biochemical-Cellular-Pharmacology_202612-132013-1) | Dec 18 |
@@ -803,6 +790,9 @@ Newest roles first. Date Posted = when the employer posted the role.
 | ↳ | 2027 Summer Intern - AI Biology & Translation, Data Science & Statistics | South San Francisco, CA | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME--2027-Summer-Intern---AI-Biology---Translation--Data-Science---Statistics_202612-131986) | Dec 15 |
 | ↳ | Synthesis Molecule Pharmaceutics-Summer Intern | South San Francisco, CA | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Synthesis-Molecule-Pharmaceutics-Summer-Intern_202611-130737) | Dec 15 |
 | **Idaho National Laboratory** | Radiochemistry/Radiation Science Intern - Summer 2027 | Idaho Falls, ID | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2519) | Dec 15 |
+| **Infleqtion** | Summer 2027 QGG Intern | Louisville, CO | [Apply](https://apply.workable.com/infleqtion/j/7AB448C2A1/) | Dec 15 |
+| ↳ | Summer 2027 Quantum Physicist Intern | Madison, WI | [Apply](https://apply.workable.com/infleqtion/j/084601DB2C/) | Dec 15 |
+| ↳ | Summer 2027 Test Automation Engineering Intern | Louisville, CO | [Apply](https://apply.workable.com/infleqtion/j/22DA2E4F8D/) | Dec 15 |
 | **LLNL** | National Security Engineering Division (NSED) Undergraduate Intern - Summer 2027 | Livermore, CA | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990017471946) | Dec 15 |
 | ↳ | National Security Engineering Division (NSED) Graduate Intern - Summer 2027 | Livermore, CA | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990017471956) | Dec 15 |
 | ↳ | Extreme Light, Matter, and Fusion Graduate Intern - Summer 2027 | Livermore, CA | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990017471707) | Dec 15 |
@@ -934,6 +924,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Pacific Fusion** | Summer 2027 Modeling and Simulation Intern | San Leandro, CA | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4505730009) | Nov 16 |
 | ↳ | Summer 2027 Experimental Physics, X-Ray Diagnostics Internship | San Leandro, CA | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4505604009) | Nov 16 |
 | **Vertex Pharmaceuticals** | Summer Intern 2027, Process Chemistry - San Diego | San Diego, CA | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/san-diego-ca/summer-intern-2027--process-chemistry---san-diego_req-31307-1) | Nov 16 |
+| ↳ | Summer Intern 2027, Drug Metabolism & Pharmacokinetics | San Diego, CA | [Apply](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/San-Diego-CA/Summer-Intern-2027--Drug-Metabolism---Pharmacokinetics_REQ-31305-1) | Nov 13 |
 | ↳ | Summer Intern 2027, Process Chemistry, MSAT - PhD | Boston, MA | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/boston-ma/summer-intern-2027--process-chemistry--msat---phd_req-31313-1) | Nov 13 |
 | **Amgen** | Grad Intern - PKDM-BA (Summer 2027) | South San Francisco, CA | [Apply](https://amgen.wd1.myworkdayjobs.com/careers/job/us---california---south-san-francisco/grad-intern---pkdm-ba--summer-2027-_r-261206) | Nov 12 |
 | ↳ | Grad Intern – Computational Chemistry (summer 2027) | Remote | [Apply](https://amgen.wd1.myworkdayjobs.com/careers/job/united-states---remote/grad-intern---computational-chemistry--summer-2027-_r-261445) | Nov 12 |
@@ -957,6 +948,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Amgen** | Grad Intern – Target Safety Risk Weighting and Evaluation Strategies (Summer 2027) | Remote | [Apply](https://amgen.wd1.myworkdayjobs.com/careers/job/united-states---remote/grad-intern---target-safety-risk-weighting-and-evaluation-strategies--summer-2027-_r-259961) | Nov 3 |
 | **Commonwealth Fusion Systems** | Intern - R&D Multiphysics Simulation Intern - Spring or Summer 2027 | Somerville, MA | [Apply](https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568) | Nov 3 |
 | **University Corporation for Atmospheric Research** | 2027 SIParCS Graduate Student Internships | Boulder, CO | [Apply](https://ucar.wd5.myworkdayjobs.com/ucar_careers/job/boulder-co/xmlname-2027-siparcs-graduate-student-internships_req-2026-230-2) | Nov 3 |
+| **Abbott** | 2027 R&D Cancer Diagnostics Intern | Central, LA | [Apply](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/united-states---california---la-jolla/xmlname-2027-r-d-cancer-diagnostic-intern_31162891) | Nov 2 |
 | **Corning** | Science & Technology - Materials Modeling Intern - Summer 2027 | Corning, NY | [Apply](https://corningjobs.corning.com/job/Corning-Science-&-Technology-Materials-Modeling-Intern-Summer-2027-NY-14831/1446834100/) | Nov 2 |
 | **University Corporation for Atmospheric Research** | 2027 NSF SOARS First-Year Protege | Boulder, CO | [Apply](https://ucar.wd5.myworkdayjobs.com/ucar_careers/job/boulder-co/xmlname-2027-nsf-soars-first-year-protege_req-2026-208-1) | Nov 2 |
 | **Stantec** | Geology Intern - Energy & Resources (Summer 2027) | Reno, NV | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008553) | Oct 30 |
